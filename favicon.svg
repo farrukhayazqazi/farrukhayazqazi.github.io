@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    .tile { fill: #1c1b18; }
+    .mark { fill: #f2f1ee; }
+    /* Flip on dark browser chrome so the tile doesn't sink into the tab bar. */
+    @media (prefers-color-scheme: dark) {
+      .tile { fill: #f2f1ee; }
+      .mark { fill: #1c1b18; }
+    }
+  </style>
+  <rect class="tile" width="32" height="32" rx="8"/>
+  <g class="mark">
+    <path d="M6 9.5H13.6V12.5H9.4V14.8H12.8V17.6H9.4V22.5H6Z"/>
+    <path fill-rule="evenodd" d="M14.6 22.5L18.8 9.5H22L26.2 22.5H22.6L22.08 20.9H18.72L18.2 22.5Z M20.4 15.69L21.34 18.6H19.46Z"/>
+  </g>
+</svg>
